@@ -255,7 +255,7 @@ export default grammar({
             ),
 
             selected_name: $ => seq(
-                $._logical_name, optional(seq(".", choice(field("package", $.identifier), $.ALL), repeat(seq(".", choice($._identifier, $.ALL))))),
+                $._logical_name, optional(seq(".", choice(field("package", $.identifier), $.ALL), repeat(seq(".", choice($._designator, $.ALL))))),
             ),
 
         // Library Units

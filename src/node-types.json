@@ -8302,6 +8302,10 @@
         {
           "type": "library_type",
           "named": true
+        },
+        {
+          "type": "operator_symbol",
+          "named": true
         }
       ]
     }

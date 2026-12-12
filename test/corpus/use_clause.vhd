@@ -4,6 +4,9 @@ Various edge-cases in the use clause
 
 use ieee.math_real.all;
 use ieee.math_real.sin;
+use ieee.numeric_std."+";
+use ieee.numeric_std."and";
+use ieee.numeric_std.'x';
 use work.whatnot.all;
 use work.whatnot.func;
 use work.sin.func.all;
@@ -27,6 +30,24 @@ use my_work.all;
           library: (library_namespace)
           package: (identifier)
           (library_function))))
+    (use_clause
+      (selected_name_list
+        (selected_name
+          library: (library_namespace)
+          package: (identifier)
+          (operator_symbol))))
+    (use_clause
+      (selected_name_list
+        (selected_name
+          library: (library_namespace)
+          package: (identifier)
+          (operator_symbol))))
+    (use_clause
+      (selected_name_list
+        (selected_name
+          library: (library_namespace)
+          package: (identifier)
+          (library_constant_std_logic))))
     (use_clause
       (selected_name_list
         (selected_name

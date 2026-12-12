@@ -271,7 +271,7 @@
                         "members": [
                           {
                             "type": "SYMBOL",
-                            "name": "_identifier"
+                            "name": "_designator"
                           },
                           {
                             "type": "SYMBOL",
